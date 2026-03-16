@@ -1,0 +1,136 @@
+{
+  "name": "Pantene",
+  "description": "Шампуни и уход за волосами P&G (Pantene)",
+
+  "pg_brands": [
+    "pantene", "пантин", "пантене",
+    "pantene pro", "pantene pro v",
+    "pantene miracles", "pantene восстановление"
+  ],
+
+  "competitors": [
+    "loreal", "l'oreal", "лореаль",
+    "schwarzkopf", "шварцкопф",
+    "head & shoulders", "head and shoulders", "хед энд шолдерс",
+    "garnier", "гарнье",
+    "kerastase", "керастаз",
+    "wella", "велла",
+    "estel", "эстель",
+    "clearcare", "чистая линия",
+    "elvive", "elve", "эльсев",
+    "syoss", "сьос",
+    "tresemme", "тресемме",
+    "gliss", "глисс",
+    "nivea", "нивея",
+    "organic shop", "organic"
+  ],
+
+  "queries": {
+    "брендовые": [
+      "pantene",
+      "pantene pro",
+      "pantene pro v",
+      "шампунь pantene",
+      "pantene для волос",
+      "бальзам pantene",
+      "pantene восстановление",
+      "pantene miracles",
+      "pantene интенсивное восстановление",
+      "шампунь pantene pro",
+      "шампунь pantene pro v",
+      "pantene ополаскиватель",
+      "pantene бальзам ополаскиватель",
+      "pantene отзывы",
+      "pantene pro miracles"
+    ],
+    "категорийные": [
+      "шампунь",
+      "шампунь для волос",
+      "шампунь отзывы",
+      "шампунь от перхоти",
+      "шампуни купить",
+      "сухой шампунь",
+      "мужской шампунь",
+      "шампунь против выпадения",
+      "шампунь от выпадения",
+      "шампунь для роста волос",
+      "лучшие шампуни",
+      "шампунь для окрашенных волос",
+      "шампунь бальзам",
+      "шампунь восстановление",
+      "шампунь для сухих волос"
+    ],
+    "сравнительные": [
+      "pantene или loreal",
+      "loreal или pantene",
+      "pantene или schwarzkopf",
+      "pantene или garnier",
+      "garnier или pantene",
+      "pantene или elvive",
+      "elvive или pantene",
+      "pantene или head shoulders",
+      "head shoulders или pantene",
+      "какой шампунь лучше pantene или loreal",
+      "pantene или tresemme",
+      "pantene pro или loreal",
+      "pantene или kerastase",
+      "pantene или wella",
+      "pantene или estel"
+    ],
+    "консультационные": [
+      "какой шампунь лучше",
+      "какой шампунь выбрать",
+      "какой шампунь от перхоти",
+      "какой шампунь для волос",
+      "какой шампунь купить",
+      "какой шампунь для выпадения волос",
+      "какой шампунь для роста волос",
+      "какие шампуни лучше",
+      "какой шампунь для окрашенных волос",
+      "какой шампунь использовать",
+      "какой шампунь самый лучший",
+      "какой шампунь подходит",
+      "какой шампунь для сухих волос",
+      "какой бальзам для волос",
+      "какой шампунь от перхоти лучше"
+    ]
+  },
+
+  "domain_types": {
+    "Маркетплейсы": [
+      "www.ozon.ru", "OZON.ru", "ozon.ru",
+      "www.wildberries.ru", "wildberries.ru",
+      "market.yandex.ru", "megamarket.ru",
+      "goldapple.ru", "www.letu.ru", "letu.ru"
+    ],
+    "Аптеки / мед. магазины": [
+      "apteka.ru", "www.eapteka.ru", "eapteka.ru",
+      "stolichki.ru", "megapteka.ru", "Megapteka.ru",
+      "uteka.ru", "zdravcity.ru", "www.rigla.ru"
+    ],
+    "Электроника / техника": [
+      "club.dns-shop.ru", "mvideo.ru", "citilink.ru", "ixbt.com"
+    ],
+    "Обзоры / рейтинги": [
+      "dtf.ru", "vc.ru", "hi-tech.mail.ru",
+      "MarkaKachestva.ru", "relish-tech.com",
+      "bestproducts.mail.ru", "alpha56.ru"
+    ],
+    "Медиа / журналы": [
+      "kp.ru", "www.kp.ru", "health.mail.ru",
+      "dzen.ru", "championat.com", "TEA.ru"
+    ],
+    "Отзовики / форумы": [
+      "irecommend.ru", "otzovik.com", "reviews.yandex.ru", "vk.com"
+    ],
+    "Офиц. сайты P&G": [
+      "pantene.ru", "pg.com"
+    ],
+    "Офиц. сайты конкурентов": [
+      "loreal-paris.ru", "garnier.ru", "schwarzkopf.ru"
+    ],
+    "Справочники": [
+      "ru.wikipedia.org"
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "name": "Oral Care",
+  "description": "Зубные щётки и пасты P&G (Oral-B, Blend-a-Med)",
+
+  "pg_brands": [
+    "oral-b", "oral b", "oral-b pro", "oral b pro",
+    "oral-b io", "oral b io", "oral-b vitality", "oral b vitality",
+    "орал би", "орал-би", "оралби",
+    "blend-a-med", "blend a med", "бленд-а-мед", "бленд а мед"
+  ],
+
+  "competitors": [
+    "philips", "philips sonicare", "sonicare", "филипс",
+    "colgate", "колгейт",
+    "sensodyne", "сенсодин",
+    "lacalut", "лакалют",
+    "splat", "сплат",
+    "r.o.c.s.", "rocs", "рокс",
+    "elmex", "элмекс",
+    "aquafresh",
+    "listerine", "листерин",
+    "president", "президент",
+    "parodontax", "пародонтакс",
+    "biorepair", "биорепеар",
+    "revyline", "ревилайн",
+    "pecham", "b well", "b.well",
+    "xiaomi", "dr.bei"
+  ],
+
+  "queries": {
+    "брендовые": [
+      "oral b",
+      "щетка oral b",
+      "oral b зубная",
+      "орал би",
+      "зубная щетка oral b",
+      "oral b электрическая",
+      "электрическая щетка oral b",
+      "oral b pro",
+      "щетка орал би",
+      "oral b электрическая зубная",
+      "электрическая зубная щетка oral b",
+      "орал би зубная",
+      "зубная щетка орал би",
+      "oral b io",
+      "oral b vitality"
+    ],
+    "категорийные": [
+      "зубная паста",
+      "зубная щетка",
+      "электрическая зубная щетка",
+      "лучшие зубные пасты",
+      "зубная паста отзывы",
+      "зубная паста купить",
+      "детская зубная паста",
+      "зубная щетка купить",
+      "отбеливающая зубная паста",
+      "отбеливающие зубные пасты",
+      "лучшие зубные щетки",
+      "biorepair зубная паста",
+      "зубная паста для зубов",
+      "зубная паста стоматолог",
+      "зубная паста с фтором"
+    ],
+    "сравнительные": [
+      "philips или oral b",
+      "орал би или филипс",
+      "щетки орал би или филипс",
+      "oral b или sonicare",
+      "philips sonicare или oral b",
+      "щетка oral b или philips",
+      "revyline или oral b",
+      "oral b или ультразвуковая",
+      "орал би или филипс зубная",
+      "pecham или oral b",
+      "b well или oral b",
+      "электрическая зубная щетка oral b или philips",
+      "что лучше oral b или philips",
+      "oral b или philips sonicare что лучше",
+      "oral b io или genius"
+    ],
+    "консультационные": [
+      "какая зубная паста лучше",
+      "какую электрическую зубную щетку",
+      "какая зубная щетка лучше",
+      "какая электрическая зубная щетка лучше",
+      "какую зубную щетку выбрать",
+      "зубная паста какую выбрать",
+      "какая зубная паста для зубов",
+      "какие есть зубные пасты",
+      "какую электрическую зубную щетку выбрать",
+      "какую зубную щетку купить",
+      "какая зубная паста самая",
+      "зубная паста какая лучше для зубов",
+      "электрическая зубная щетка какую купить",
+      "какая зубная паста самая лучшая",
+      "какой зубной пастой чистить"
+    ]
+  },
+
+  "domain_types": {
+    "Маркетплейсы": [
+      "www.ozon.ru", "OZON.ru", "ozon.ru",
+      "www.wildberries.ru", "wildberries.ru",
+      "market.yandex.ru", "megamarket.ru",
+      "goldapple.ru", "www.letu.ru"
+    ],
+    "Аптеки / мед. магазины": [
+      "apteka.ru", "www.eapteka.ru", "eapteka.ru",
+      "stolichki.ru", "megapteka.ru", "Megapteka.ru",
+      "uteka.ru", "zdravcity.ru", "www.rigla.ru", "apteka74.ru"
+    ],
+    "Стоматологические магазины": [
+      "doctorslon.ru", "dentomirshop.ru", "ochkov.net",
+      "dent-mart.ru", "batyastore.ru"
+    ],
+    "Электроника / техника": [
+      "club.dns-shop.ru", "mvideo.ru", "citilink.ru", "ixbt.com"
+    ],
+    "Обзоры / рейтинги": [
+      "dtf.ru", "vc.ru", "hi-tech.mail.ru",
+      "MarkaKachestva.ru", "relish-tech.com",
+      "bestproducts.mail.ru", "alpha56.ru"
+    ],
+    "Медиа / журналы": [
+      "kp.ru", "www.kp.ru", "health.mail.ru",
+      "dzen.ru", "championat.com", "TEA.ru"
+    ],
+    "Отзовики / форумы": [
+      "irecommend.ru", "otzovik.com", "reviews.yandex.ru", "vk.com"
+    ],
+    "Стоматология / медицина": [
+      "24stoma.ru", "dentika.ru", "dentaly.org", "zub.ru",
+      "1001doc.ru", "identist.by", "VIVI.clinic",
+      "mc-zp.ru", "AlmaMed.su", "stomatol.com",
+      "43.rospotrebnadzor.ru", "tabib.ru", "dentaplan.ru"
+    ],
+    "Офиц. сайты P&G": [
+      "oralb-russia.ru", "braun-russia.ru"
+    ],
+    "Офиц. сайты конкурентов": [
+      "biorepair.ru", "randewoo.ru", "personal-care.ru"
+    ],
+    "Справочники": [
+      "ru.wikipedia.org"
+    ]
+  }
+}

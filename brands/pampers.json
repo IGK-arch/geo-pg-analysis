@@ -1,0 +1,134 @@
+{
+  "name": "Pampers",
+  "description": "Подгузники и уход за малышами P&G (Pampers)",
+
+  "pg_brands": [
+    "pampers", "памперс", "памперсы",
+    "pampers premium", "pampers care",
+    "pampers premium care", "pampers baby",
+    "pampers pants", "pampers dry", "pampers baby dry"
+  ],
+
+  "competitors": [
+    "huggies", "хаггис", "хаггиз",
+    "libero", "либеро",
+    "goon", "гун",
+    "merries", "меррис",
+    "moony", "муни",
+    "bella baby", "белла бэби",
+    "sun herald", "сан херальд",
+    "premium care", "muumi",
+    "pampers pure", "pampers swaddlers",
+    "японские подгузники",
+    "финские подгузники"
+  ],
+
+  "queries": {
+    "брендовые": [
+      "pampers",
+      "подгузники pampers",
+      "трусики pampers",
+      "pampers premium",
+      "pampers care",
+      "pampers premium care",
+      "подгузники трусики pampers",
+      "pampers pants",
+      "pampers размеры",
+      "pampers 4",
+      "pampers 5",
+      "pampers baby",
+      "pampers 3",
+      "pampers 6",
+      "подгузники pampers размеры"
+    ],
+    "категорийные": [
+      "подгузники",
+      "подгузники для новорожденных",
+      "подгузники купить",
+      "размеры подгузников",
+      "трусики подгузники",
+      "подгузники отзывы",
+      "подгузники для взрослых",
+      "подгузники памперсы",
+      "лучшие подгузники",
+      "подгузники 1 размер",
+      "подгузники 2 размер",
+      "подгузники 3 размер",
+      "подгузники 4 размер",
+      "подгузники 5 размер",
+      "подгузники сколько нужно"
+    ],
+    "сравнительные": [
+      "huggies или pampers",
+      "pampers или huggies",
+      "pampers premium care или huggies elite soft",
+      "pampers или libero",
+      "libero или pampers",
+      "pampers или merries",
+      "pampers или goon",
+      "что лучше pampers или huggies",
+      "pampers или японские подгузники",
+      "pampers или bella baby",
+      "pampers pants или huggies",
+      "pampers или muumi",
+      "какие подгузники лучше pampers или huggies",
+      "pampers или sun herald",
+      "pampers baby или huggies"
+    ],
+    "консультационные": [
+      "какие памперсы лучше",
+      "какие памперсы для новорожденных",
+      "какие памперсы самые лучшие",
+      "какие памперсы купить",
+      "какие подгузники лучше",
+      "какие подгузники для новорожденных",
+      "какие подгузники лучше купить",
+      "какие подгузники выбрать",
+      "какие подгузники лучше отзывы",
+      "какой размер подгузников",
+      "какие памперсы для мальчиков",
+      "какие памперсы для девочек",
+      "какие подгузники для новорожденных лучше",
+      "какие памперсы нужны новорожденному",
+      "какие подгузники лучше для детей"
+    ]
+  },
+
+  "domain_types": {
+    "Маркетплейсы": [
+      "www.ozon.ru", "OZON.ru", "ozon.ru",
+      "www.wildberries.ru", "wildberries.ru",
+      "market.yandex.ru", "megamarket.ru",
+      "goldapple.ru", "www.letu.ru", "letu.ru"
+    ],
+    "Аптеки / мед. магазины": [
+      "apteka.ru", "www.eapteka.ru", "eapteka.ru",
+      "stolichki.ru", "megapteka.ru", "Megapteka.ru",
+      "uteka.ru", "zdravcity.ru", "www.rigla.ru"
+    ],
+    "Электроника / техника": [
+      "club.dns-shop.ru", "mvideo.ru", "citilink.ru", "ixbt.com"
+    ],
+    "Обзоры / рейтинги": [
+      "dtf.ru", "vc.ru", "hi-tech.mail.ru",
+      "MarkaKachestva.ru", "relish-tech.com",
+      "bestproducts.mail.ru", "alpha56.ru"
+    ],
+    "Медиа / журналы": [
+      "kp.ru", "www.kp.ru", "health.mail.ru",
+      "dzen.ru", "championat.com", "TEA.ru"
+    ],
+    "Отзовики / форумы": [
+      "irecommend.ru", "otzovik.com", "reviews.yandex.ru", "vk.com"
+    ],
+    "Офиц. сайты P&G": [
+      "pampers.ru", "pg.com"
+    ],
+    "Офиц. сайты конкурентов": [
+      "huggies.ru", "libero.ru"
+    ],
+    "Справочники": [
+      "ru.wikipedia.org"
+    ]
+  }
+}

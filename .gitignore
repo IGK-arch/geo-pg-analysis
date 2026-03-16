@@ -1,0 +1,43 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Results and data (large, user-specific)
+results/
+charts/
+*.xlsx
+*.xls
+
+# Logs and temp
+*.log
+*.tmp
+_*.py
+_*.txt
+_*.json
+
+# Playwright
+playwright-report/
+test-results/
+.blob/
+
+# OS
+.DS_Store
+Thumbs.db
