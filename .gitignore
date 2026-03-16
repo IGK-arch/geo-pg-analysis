@@ -29,9 +29,11 @@ charts/
 # Logs and temp
 *.log
 *.tmp
-_*.py
+_sc_*.py
+_alice_*.py
+_extract_*.py
 _*.txt
-_*.json
+_queries_*.json
 
 # Playwright
 playwright-report/
